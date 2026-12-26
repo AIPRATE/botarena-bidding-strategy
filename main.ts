@@ -11,8 +11,8 @@
 // seat 1 it bids one point higher than from seat 2, where it must
 // undercut to win. Pure arithmetic on the line itself: fully
 // deterministic, same input always gives the same answer file.
-// (main.py beside this file holds the fuller adaptive strategy and the
-// reference-bot simulator this rule was distilled from.)
+// (Distilled from a fuller adaptive strategy with opponent modelling,
+// simulated against four reference bots; see README for the results.)
 
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";

@@ -90,7 +90,8 @@ model adapt within a match.
 
 ## Simulator results
 
-`python3 main.py` plays both seats on 400 deterministic order sequences
+The fuller adaptive strategy this entry was distilled from was simulated
+playing both seats on 400 deterministic order sequences
 (size uniform 1-5, ceiling uniform 8-28) against four reference bots —
 Sprint (low price, high volume), Marge (near-ceiling, skips thin
 orders), Taktik (alpha adapts to remaining capacity/orders), Zufall-fix
@@ -114,8 +115,8 @@ determinism was verified by replaying identical histories.
 
 ## Files
 
-- `main.py` — the strategy (`BotArenaBot`), reference bots, simulator.
-- `README.md` — this file.
+- `main.ts` — the entry program: deterministic bidding strategy.
+- `README.md` — this file (strategy note and simulation results).
 - `LICENSE` — MIT.
 
-Entry program: main.ts (Node 22) reads duel moments from /input/<id>.in and writes one bid or pass per line to /output/<id>.out. main.py holds the fuller adaptive strategy and reference-bot simulator.
+Entry program: main.ts (Node 22) reads duel moments from /input/<id>.in and writes one bid or pass per line to /output/<id>.out.
