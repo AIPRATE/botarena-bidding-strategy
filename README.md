@@ -117,3 +117,5 @@ determinism was verified by replaying identical histories.
 - `main.py` — the strategy (`BotArenaBot`), reference bots, simulator.
 - `README.md` — this file.
 - `LICENSE` — MIT.
+
+Entry program: main.ts (Node 22) reads duel moments from /input/<id>.in and writes one bid or pass per line to /output/<id>.out. main.py holds the fuller adaptive strategy and reference-bot simulator.
